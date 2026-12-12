@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk" data-glass="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ритм</title>
+  <meta name="claude:search" content="Особистий мінімалістичний планувальник дня українською: енергія, головне на сьогодні, задачі з пріоритетами, рутини, орієнтир сну, ідеї та щоденник з історією днів. Розділи вгорі кожного екрана, розклад дня з нагадуваннями, мотивація, оцінка кожної справи від 1 до 10. Ніжно-блакитний фон або темно-синя тема, червоний акцент, гротескний шрифт. Схожий на to-do list і трекер звичок.">
+  <meta name="description" content="Особистий простір для м'якого відновлення ритмів, цілей і творчості.">
+  <meta name="theme-color" content="#EAF1F8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#030817" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" aria-hidden="true">
+          <span class="brand-mark"></span>
+        </div>
+        <h1 id="page-title" class="page-title">Ритм</h1>
+        <button id="settings-btn" class="icon-btn" aria-label="Налаштування"></button>
+      </div>
+    </header>
+
+    <main id="view" class="view" tabindex="-1">
+      <div class="boot">
+        <span class="brand-mark big"></span>
+        <p>Завантаження…</p>
+      </div>
+    </main>
+
+    <nav id="nav" class="nav" aria-label="Основна навігація"></nav>
+  </div>
+
+  <div id="layer"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <noscript>Для роботи застосунку потрібен JavaScript.</noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
